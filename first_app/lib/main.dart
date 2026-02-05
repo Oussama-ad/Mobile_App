@@ -22,7 +22,13 @@ class Home extends StatelessWidget {
     //               ),
     //    ), // this is for text below is thje one for images 
       // child: Image(image: NetworkImage("https://picsum.photos/200")), // this is for images from the web 
-      child: Image.asset("assets/ezio.jpg"),
+      // child: Image.asset("assets/ezio.jpg"), // this is for adding an image from the assests ( we have also to modify the pubspec.yaml file)
+      // child: Icon(Icons.adb_sharp , 
+      // color: Colors.pinkAccent,size: 250,),
+      child: ElevatedButton.icon(onPressed: ()=>print("hello from the app "), // to combbine a button with an icon 
+      icon: Icon(Icons.mail_lock_sharp) , // if we want a simlpe button we just use ELevatedbutton without .icon
+      label: Text("Mail Me"), // we can use a clickable button by using IconButton as a method in child 
+      )
    ),
    floatingActionButton: FloatingActionButton(
      onPressed: () {
